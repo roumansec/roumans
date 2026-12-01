@@ -1,7 +1,15 @@
 <!DOCTYPE html>
 <html lang="es-EC"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Roumans</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com https://www.googletagmanager.com https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self'; connect-src 'self' https://script.google.com https://script.googleusercontent.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com; frame-src https://challenges.cloudflare.com; object-src 'none'; base-uri 'none'; form-action 'none'; manifest-src 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#111111">
+<title>Roumans | Tienda en línea con envíos a todo el Ecuador</title>
+<link rel="canonical" href="https://roumansec.github.io/roumans/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="ROUMANS"><meta property="og:locale" content="es_EC">
+<meta property="og:title" content="Roumans | Tienda en línea con envíos a todo el Ecuador"><meta property="og:url" content="https://roumansec.github.io/roumans/">
+<meta property="og:description" content="Consulta nuestros productos, haz tu pedido y da seguimiento a tu compra. Envíos a todo el Ecuador.">
+<meta property="og:image" content="https://roumansec.github.io/roumans/logo.png"><meta name="twitter:card" content="summary">
 <meta name="description" content="ROUMANS: tienda en línea con envíos a todo el Ecuador. Consulta nuestros productos, haz tu pedido y da seguimiento a tu compra.">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
@@ -124,7 +132,7 @@ input[type=checkbox]{width:auto;margin:0 8px 0 0;accent-color:#111}
 .lgl table{font-size:13.5px}.lgl td,.lgl th{white-space:normal;vertical-align:top}
 #ckb{position:fixed;left:12px;right:12px;bottom:12px;z-index:22;display:none;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;background:#fff;border:1px solid #d0d5dd;border-radius:14px;padding:14px 16px;box-shadow:0 8px 30px #0003;max-width:900px;margin:0 auto}
 #ckb p{margin:0;flex:1 1 320px;font-size:14px;line-height:1.5;color:#222}#ckb div{display:flex;gap:8px;flex-wrap:wrap}#ckb .b1,#ckb .b2{padding:10px 14px;margin:0}
-</style></head><body>
+</style></head><body><noscript><p style="padding:20px;text-align:center">Para usar la tienda necesitas activar JavaScript en tu navegador. También puedes escribirnos por Instagram: @roumans.ec.</p></noscript>
 <a class="skip" href="#cat" onclick="setTimeout(()=>$('#cat').focus(),0)">Saltar al contenido</a>
 <div id="bar"></div>
 <header><img src="logo.png" alt="ROUMANS"><nav id="chips" aria-label="Categorías"></nav>
@@ -132,25 +140,40 @@ input[type=checkbox]{width:auto;margin:0 8px 0 0;accent-color:#111}
 <div class="pn" id="sbar"><input id="q0" type="search" aria-label="Buscar productos" placeholder="Buscar productos…" oninput="S.q=this.value;paint();if(this.value.length==1)$('#cat').scrollIntoView()"></div>
 <div class="pn" id="mnu"></div></header>
 <section class="hero"><h1 id="hero"></h1></section>
-<main id="cat" tabindex="-1"><h2 id="ctt">Nuestros Productos</h2><div class="grid" id="grid"><p>Cargando…</p></div></main>
+<main id="cat" tabindex="-1"><h2 id="ctt">Nuestros Productos</h2><div class="grid" id="grid" aria-live="polite"><p>Cargando…</p></div></main>
 <footer><div class="soc" id="soc"></div><nav class="lg" aria-label="Información legal"><button onclick="legal('priv')">Política de privacidad</button><button onclick="legal('terms')">Términos y condiciones</button><button onclick="legal('cook')">Política de cookies</button><button onclick="ckCfg()">Configurar cookies</button><button onclick="legal('refund')">Devoluciones y reembolsos</button></nav>© 2026 ROUMANS. Todos los derechos reservados.<br><small>Precios en USD con IVA incluido.</small></footer>
 <div id="cv" onclick="if(event.target==this)closeCart()"><aside id="cd" role="dialog" aria-modal="true" aria-labelledby="ct"><button id="cxb" onclick="closeCart()" aria-label="Cerrar carrito"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button><h2 id="ct">Tu carrito</h2><p id="cs2"></p><div id="cl"></div><div id="cf"></div></aside></div>
 <button id="spf" onclick="supportUI()"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/><path d="M19 20a3 3 0 0 1-3 2h-3"/></svg>Soporte</button>
 <div id="sv" onclick="if(event.target==this)closeSupport()"><aside id="sd" role="dialog" aria-modal="true" aria-labelledby="st"><button id="sxb" onclick="closeSupport()" aria-label="Cerrar soporte"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button><h2 id="st">Soporte</h2><p class="sub">¿En qué podemos ayudarte?</p><div id="swa"></div>
-<div class="sbx"><h3>Seguimiento de pedido</h3><p>Para proteger tu información, ingresa tu cédula / RUC y el número de pedido que aparece en tu comprobante.</p><label for="tkc">Cédula / RUC</label><input id="tkc" inputmode="numeric" autocomplete="off" placeholder="Ej. 1712345678" aria-required="true" onkeydown="if(event.key=='Enter')trackOrder()"><label for="tk">Número de pedido</label><input id="tk" autocomplete="off" placeholder="Ej. VTA-0001 (completo, con letras y guion)" aria-required="true" onkeydown="if(event.key=='Enter')trackOrder()"><p class="mn">Usamos estos datos solo para validar que el pedido es tuyo.</p><button class="b1" onclick="trackOrder()">Dar seguimiento</button><div id="tkr" aria-live="polite"></div></div></aside></div>
+<div class="sbx"><h3>Seguimiento de pedido</h3><p>Para proteger tu información, ingresa tu cédula / RUC y el número de pedido que aparece en tu comprobante.</p><label for="tkc">Cédula / RUC</label><input id="tkc" inputmode="numeric" autocomplete="off" placeholder="Ej. 1712345678" aria-required="true" onkeydown="if(event.key=='Enter')trackOrder()"><label for="tk">Número de pedido</label><input id="tk" autocomplete="off" placeholder="Ej. VTA-0001-4827 (completo, con letras y guiones)" aria-required="true" onkeydown="if(event.key=='Enter')trackOrder()"><p class="mn">Usamos estos datos solo para validar que el pedido es tuyo.</p><div id="tsT"></div><button class="b1" onclick="trackOrder()">Dar seguimiento</button><div id="tkr" aria-live="polite"></div></div></aside></div>
 <div class="ov" id="ov"><div id="ovc" role="dialog" aria-modal="true" tabindex="-1"></div></div><div id="adm"></div><div id="toast" role="status" aria-live="polite"></div>
 <script>
+if(top!==self){try{top.location=self.location}catch(x){document.documentElement.innerHTML=''}}
 const API='https://script.google.com/macros/s/AKfycbwZCEVOcMgCrp7p0eCaqMANx0IG8Fcxd9KdbQLVkuEXE_V0MSHv2270GV3St81R7k1l/exec'; // ← URL de implementación de Apps Script (termina en /exec)
 const $=s=>document.querySelector(s),e=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),m=n=>'$'+(+n||0).toFixed(2);
 const S={p:[],cfg:{},cart:[],A:null,key:'',cat:'Todas',q:''};
+/* Saneadores: solo enlaces https y colores hex (evita inyección por datos de la hoja) */
+const su=u=>/^https:\/\//i.test(String(u||'').trim())?String(u).trim():'',hx=c=>/^#[0-9a-fA-F]{3,8}$/.test(String(c||''))?c:'#cccccc';
+/* Cédula / RUC: formato y dígito verificador (módulo 10). Pasaportes alfanuméricos se aceptan por formato. */
+const m10=d=>{const k=[2,1,2,1,2,1,2,1,2];let s=0;for(let i=0;i<9;i++){let v=+d[i]*k[i];if(v>9)v-=9;s+=v}return(10-s%10)%10===+d[9]};
+const cedOk=t=>{t=String(t||'').replace(/[\s.\-]/g,'');if(!/^[0-9A-Za-z]{5,20}$/.test(t))return false;
+  if(/^\d{10}$/.test(t)||/^\d{13}$/.test(t)){const pv=+t.slice(0,2),th=+t[2];if(!((pv>=1&&pv<=24)||pv==30))return false;
+    if(t.length==10&&!(th<6&&m10(t)))return false;if(t.length==13&&(t.slice(10)=='000'||(th<6&&!m10(t))))return false}
+  return true};
+/* Anti-robots (Cloudflare Turnstile): déjalo vacío para desactivarlo. Pega aquí tu "site key" para activarlo. */
+const TS_KEY='';let TSL=null;const TSW={};
+const tsLoad=()=>TS_KEY?(TSL||(TSL=new Promise((ok,no)=>{const s=document.createElement('script');s.src='https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit';s.async=1;s.onload=ok;s.onerror=()=>{TSL=null;no()};document.head.appendChild(s)}))):Promise.resolve();
+async function tsMount(id){if(!TS_KEY||TSW[id]!=null)return;try{await tsLoad();TSW[id]=turnstile.render('#'+id,{sitekey:TS_KEY})}catch{}}
+const tsTok=id=>TS_KEY&&TSW[id]!=null?(turnstile.getResponse(TSW[id])||''):'',tsReset=id=>{if(TS_KEY&&TSW[id]!=null)try{turnstile.reset(TSW[id])}catch{}};
 const BAD=API=>API.startsWith('PEGA')?'Falta pegar la URL del Web App en index.html (const API)':!/script\.google\.com\/macros\/s\/.+\/exec/.test(API)?'La URL debe ser la de Apps Script y terminar en /exec':'';
 const api=async o=>{
   const b=BAD(API);if(b)return{ok:0,error:b};
-  try{const t=await(await fetch(API,{method:'POST',body:JSON.stringify(o)})).text();
-    try{return JSON.parse(t)}catch{return{ok:0,error:'La URL no devolvió datos: en la implementación usa acceso "Cualquier persona" y publica una nueva versión'}}
-  }catch(x){return{ok:0,error:'Sin conexión con la hoja: revisa que la URL sea la /exec y que el acceso sea "Cualquier persona"'}}};
+  const ac=new AbortController(),tm=setTimeout(()=>ac.abort(),30000);
+  try{const t=await(await fetch(API,{method:'POST',body:JSON.stringify(o),signal:ac.signal})).text();
+    try{return JSON.parse(t)}catch{return{ok:0,error:'No pudimos conectar con la tienda. Inténtalo de nuevo en unos minutos.'}}
+  }catch(x){return{ok:0,error:'Sin conexión con la tienda. Revisa tu internet e inténtalo de nuevo.'}}finally{clearTimeout(tm)}};
 const cols=p=>{try{return Array.isArray(p.colores)?p.colores:JSON.parse(p.colores||'[]')}catch{return[]}};let CP=null,SEL='';
-const imgs=p=>{try{return Array.isArray(p.imagenes)?p.imagenes:JSON.parse(p.imagenes||'[]')}catch{return[]}};
+const imgs=p=>{try{return(Array.isArray(p.imagenes)?p.imagenes:JSON.parse(p.imagenes||'[]')).map(su).filter(Boolean)}catch{return[]}};
 const toast=t=>{const x=$('#toast');x.textContent=t;x.style.display='block';clearTimeout(toast.t);toast.t=setTimeout(()=>x.style.display='none',2800)};
 let LASTF=null;
 const show=(h,w)=>{if($('#ov').style.display!='block')LASTF=document.activeElement;const c=$('#ovc');c.className=w?'wide':'';c.innerHTML='<button class="x" onclick="hide()" aria-label="Cerrar">×</button>'+h;
@@ -166,9 +189,13 @@ const tbl=(h,r)=>`<div class="tw"><table><tr>${h.map(x=>`<th>${x}`).join('')}${r
 
 /* ===== TIENDA PÚBLICA ===== */
 async function load(){
-  const b=BAD(API);if(b){$('#grid').innerHTML='<p>'+b+'.</p>';return}
-  try{const r=JSON.parse(await(await fetch(API)).text());if(!r.ok)throw 0;S.p=r.productos;S.cfg=r.config;paint()}
-  catch(x){$('#grid').innerHTML='<p>No se pudo cargar el catálogo. Abre la URL del Web App en el navegador: debe mostrar datos y no una página de inicio de sesión. Revisa que el acceso sea "Cualquier persona" y que hayas publicado una nueva versión.</p>'}
+  const b=BAD(API);if(b){$('#grid').innerHTML='<p>'+e(b)+'.</p>';return}
+  const ac=new AbortController(),tm=setTimeout(()=>ac.abort(),20000);
+  try{const r=JSON.parse(await(await fetch(API,{signal:ac.signal})).text());if(!r.ok)throw 0;S.p=r.productos;S.cfg=r.config;
+    try{localStorage.setItem('rm_cat',JSON.stringify({t:Date.now(),p:r.productos,c:r.config}))}catch{}paint()}
+  catch(x){if(!S.p.length)$('#grid').innerHTML='<div role="alert"><p>No pudimos cargar el catálogo. Revisa tu conexión e inténtalo de nuevo.</p><button class="b1" onclick="load()">Reintentar</button></div>';
+    else toast('No se pudo actualizar el catálogo')}
+  finally{clearTimeout(tm)}
 }
 const IC={fb:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12z"/></svg>',
 ig:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3zm5 3.5a4.5 4.5 0 1 1 0 9 4.5 4.5 0 0 1 0-9zm0 2a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5zM17.6 5.9a1.1 1.1 0 1 1 0 2.2 1.1 1.1 0 0 1 0-2.2z"/></svg>',
@@ -185,11 +212,16 @@ function pickCat(c){S.cat=c;closeP();paint();$('#cat').scrollIntoView()}
 function paint(){social();$('#ctt').textContent=S.cat=='Todas'?'Nuestros Productos':S.cat;
   $('#bar').textContent=S.cfg.anuncio||'';$('#hero').textContent=S.cfg.hero||'';
   const cats=['Todas',...new Set(S.p.map(p=>p.categoria).filter(Boolean))];
-  const ch=cats.map(c=>`<button class="${c==S.cat?'on':''}" onclick="pickCat('${e(c)}')">${e(c)}</button>`).join('');$('#chips').innerHTML=ch;$('#mnu').innerHTML=ch+'<button onclick="closeP();supportUI()">Soporte</button>';
+  const ch=cats.map(c=>`<button class="${c==S.cat?'on':''}" data-v="${e(c)}" onclick="pickCat(this.dataset.v)">${e(c)}</button>`).join('');$('#chips').innerHTML=ch;$('#mnu').innerHTML=ch+'<button onclick="closeP();supportUI()">Soporte</button>';
   const q=S.q.trim().toLowerCase(),l=S.p.filter(p=>(S.cat=='Todas'||p.categoria==S.cat)&&(!q||[p.nombre,p.categoria,p.sku,p.descripcion].join(' ').toLowerCase().includes(q)));
-  $('#grid').innerHTML=l.map(p=>{const i=imgs(p)[0];return`<div class="card">${i?`<img src="${e(i)}" alt="${e(p.nombre)}" loading="lazy">`:'<div class="ph" aria-hidden="true"></div>'}<div class="bd"><small>${e(p.categoria)}</small><button class="nm" onclick="prod('${e(p.sku)}')">${e(p.nombre)}</button><div class="pf"><span class="pr">${m(p.precio)}</span>${+p.stock<=0?'<small>Agotado</small>':`<button class="plus" aria-label="Agregar ${e(p.nombre)} a la bolsa" onclick="quick('${e(p.sku)}')">+</button>`}</div></div></div>`}).join('')||'<p>Sin productos disponibles.</p>';
-  const n=S.cart.reduce((a,x)=>a+x.qty,0);$('#cn').textContent=n;$('#cn').style.display=n?'block':'none';
+  $('#grid').innerHTML=l.map(p=>{const i=imgs(p)[0];return`<div class="card">${i?`<img src="${e(i)}" alt="${e(p.nombre)}" loading="lazy">`:'<div class="ph" aria-hidden="true"></div>'}<div class="bd"><small>${e(p.categoria)}</small><button class="nm" data-v="${e(p.sku)}" onclick="prod(this.dataset.v)">${e(p.nombre)}</button><div class="pf"><span class="pr">${m(p.precio)}</span>${+p.stock<=0?'<small>Agotado</small>':`<button class="plus" aria-label="Agregar ${e(p.nombre)} a la bolsa" data-v="${e(p.sku)}" onclick="quick(this.dataset.v)">+</button>`}</div></div></div>`}).join('')||'<p>Sin productos disponibles.</p>';
+  const n=S.cart.reduce((a,x)=>a+x.qty,0);$('#cn').textContent=n;$('#cn').style.display=n?'block':'none';ld()
 }
+/* Datos estructurados (schema.org) para Google */
+function ld(){if(ld.n===S.p)return;ld.n=S.p;try{let s=$('#ldj');if(!s){s=document.createElement('script');s.type='application/ld+json';s.id='ldj';document.head.appendChild(s)}
+  s.textContent=JSON.stringify({'@context':'https://schema.org','@graph':[{'@type':'Store','name':'ROUMANS','url':location.origin+location.pathname,'areaServed':'EC'},
+  ...S.p.slice(0,60).map(p=>({'@type':'Product','name':p.nombre,'sku':String(p.sku),'category':p.categoria,'image':imgs(p)[0],'description':String(p.descripcion||'').replace(/\*\*/g,'').slice(0,300)||undefined,
+  'offers':{'@type':'Offer','priceCurrency':'USD','price':(+p.precio||0).toFixed(2),'availability':+p.stock>0?'https://schema.org/InStock':'https://schema.org/OutOfStock'}}))]})}catch{}}
 const fmt=t=>e(t).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>');
 const infoMap=c=>{try{const o=JSON.parse((c||{}).info_productos||'{}');return o&&typeof o=='object'?o:{}}catch{return{}}};
 const infoOf=(sku,c=S.cfg)=>(infoMap(c)[sku]||[]).filter(x=>x&&(x.t||x.c));
@@ -197,9 +229,9 @@ function prod(sku){
   const p=S.p.find(x=>x.sku==sku),im=imgs(p),co=cols(p),inf=infoOf(sku);CP=p;SEL=(co[0]||{}).n||'';
   show(`<div class="pg"><div>${im[0]?`<img class="main-img" id="mi" src="${e(im[0])}" alt="${e(p.nombre)}">`:''}<div class="th">${im.map((u,i)=>`<button type="button" class="tbn" aria-label="Ver imagen ${i+1} de ${e(p.nombre)}" onclick="$('#mi').src=this.firstChild.src"><img src="${e(u)}" alt=""></button>`).join('')}</div></div>
   <div><small>${e(p.categoria)} · Código ${e(p.sku)}</small><h2>${e(p.nombre)}</h2><div class="pr">${m(p.precio)} USD <small style="font-weight:400;color:#5f6368;font-size:13px">IVA incluido</small></div><div class="desc">${fmt(p.descripcion)}</div>
-  ${co.length?`<div class="lbl" id="lcol">Color</div><div class="th" id="cs" role="group" aria-labelledby="lcol">${co.map((c,i)=>`<button class="sw ${i?'':'on'}" aria-pressed="${i?'false':'true'}" onclick="selCol(${i})"><i style="background:${e(c.h)}"></i>${e(c.n)}</button>`).join('')}</div>`:''}
+  ${co.length?`<div class="lbl" id="lcol">Color</div><div class="th" id="cs" role="group" aria-labelledby="lcol">${co.map((c,i)=>`<button class="sw ${i?'':'on'}" aria-pressed="${i?'false':'true'}" onclick="selCol(${i})"><i style="background:${hx(c.h)}"></i>${e(c.n)}</button>`).join('')}</div>`:''}
   <label for="q">Cantidad</label><input type="number" id="q" value="1" min="1" max="${+p.stock}">
-  <button class="b1" ${+p.stock<=0?'disabled':''} onclick="add('${e(p.sku)}')">${+p.stock<=0?'Agotado':'Agregar a la bolsa'}</button></div></div>
+  <button class="b1" ${+p.stock<=0?'disabled':''} data-v="${e(p.sku)}" onclick="add(this.dataset.v)">${+p.stock<=0?'Agotado':'Agregar a la bolsa'}</button></div></div>
   ${inf.length?`<div class="pinf"><h3>Información del producto</h3>${inf.map(x=>`<div class="pit"><h4>${e(x.t)}</h4><div class="desc">${fmt(x.c)}</div></div>`).join('')}</div>`:''}`,1);
 }
 function selCol(i){SEL=cols(CP)[i].n;document.querySelectorAll('#cs .sw').forEach((b,j)=>{b.classList.toggle('on',j==i);b.setAttribute('aria-pressed',j==i)})}
@@ -215,11 +247,13 @@ const split=t=>{const T=r2(t),B=r2(T/(1+ivaR()/100));return{t:T,s:B,i:r2(T-B)}};
 const tot=()=>split(S.cart.reduce((a,x)=>a+x.qty*S.p.find(p=>p.sku==x.sku).precio,0));
 
 /* ===== MÉTODOS DE PAGO (configurables desde admin) ===== */
-const PD=()=>[{n:'Transferencia Bancaria',on:1,t:'banco',info:''},{n:'Efectivo / Contra entrega',on:1,t:'',info:''},{n:'Tarjeta de Crédito / Débito',on:1,t:'',info:''}];
+/* Por ahora solo transferencia (se coordina por WhatsApp). Cuando integres una pasarela de tarjeta: CARD_ON=true aquí y TARJETA_ACTIVA=true en Code.gs */
+const CARD_ON=false;
+const PD=()=>[{n:'Transferencia Bancaria',on:1,t:'banco',info:''},{n:'Efectivo / Contra entrega',on:0,t:'',info:''},{n:'Tarjeta de Crédito / Débito',on:0,t:'',info:'Próximamente'}];
 const payList=c=>{try{const a=Array.isArray(c.pagos)?c.pagos:JSON.parse(c.pagos);if(Array.isArray(a)&&a.length)return a.map(x=>({n:String(x.n||''),on:x.on==1?1:0,t:x.t||'',info:x.info||''}))}catch{}return PD()};
 let CF=0,PAYS=[];
 function payUI(){
-  const l=payList(S.cfg).filter(x=>x.on&&x.n.trim());PAYS=l.length?l:PD();
+  const l=payList(S.cfg).filter(x=>x.on&&x.n.trim()&&(CARD_ON||!/tarjeta/i.test(x.n)));PAYS=l.length?l:PD().filter(x=>x.on);
   const sel=$('#c5'),cur=sel.value;sel.innerHTML=PAYS.map(x=>`<option>${e(x.n)}</option>`).join('');
   if(PAYS.some(x=>x.n==cur))sel.value=cur;payInfo();
 }
@@ -229,7 +263,7 @@ function payInfo(){const x=PAYS[$('#c5').selectedIndex]||{},t=x.t=='banco'?S.cfg
 /* ===== SOPORTE Y RASTREO ===== */
 const ESTS=['Pendiente de pago','Confirmado','En tránsito','Listo para retiro','Entregado'];
 const nEst=x=>{x=String(x||'').trim();return x&&x!='Pendiente'?x:'Pendiente de pago'};
-function supportUI(){
+function supportUI(){tsMount('tsT');
   const w=String(S.cfg.whatsapp||'').replace(/\D/g,'');
   $('#swa').innerHTML=w?`<a class="wab" target="_blank" rel="noopener" href="https://wa.me/${w}?text=${encodeURIComponent('Hola ROUMANS, necesito soporte.')}"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 3.5A11.8 11.8 0 0 0 12 0 12 12 0 0 0 1.7 17.9L0 24l6.3-1.6A12 12 0 1 0 20.5 3.5ZM12 21.9a9.9 9.9 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.9 9.9 0 1 1 12 21.9Zm5.4-7.4c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-.9 1.1-.3.2-.6 0a8 8 0 0 1-4-3.5c-.3-.5.3-.5.8-1.6.1-.2 0-.4 0-.5l-.9-2.1c-.2-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.7 3.7 0 0 0-1.1 2.7 6.4 6.4 0 0 0 1.4 3.4 14.7 14.7 0 0 0 5.7 5c2.1.9 2.1.6 2.5.6a2.1 2.1 0 0 0 1.4-1 1.7 1.7 0 0 0 .1-1c0-.1-.3-.2-.6-.3Z"/></svg>Soporte por WhatsApp</a>`:'';
   const v=$('#sv');v.style.display='block';document.body.style.overflow='hidden';
@@ -242,14 +276,15 @@ async function trackOrder(){
   const out=$('#tkr'),ced=$('#tkc').value.trim();let id=$('#tk').value.trim().toUpperCase().replace(/\s/g,'');
   if(!ced||!id)return toast('Ingresa tu cédula / RUC y el número de pedido');
   if(!/^[0-9A-Za-z]{5,20}$/.test(ced.replace(/[\s.\-]/g,'')))return toast('Revisa tu cédula / RUC');
-  if(!/^[A-Z]+-\d+$/.test(id))return toast('Escribe el número de pedido completo, tal como aparece en tu comprobante (ej. VTA-0001)');
+  if(!/^[A-Z]+-\d+(-\d+)?$/.test(id))return toast('Escribe el número de pedido completo, tal como aparece en tu comprobante (ej. VTA-0001)');
   if(TK.n>=5&&Date.now()<TK.t){out.innerHTML='<p class="tke" style="margin-top:12px">Demasiados intentos. Espera un minuto e inténtalo de nuevo.</p>';return}
   out.innerHTML='<p style="margin-top:12px">Validando…</p>';
-  const r=await api({action:'track',id,cedula:ced});
+  const ts=tsTok('tsT');if(TS_KEY&&!ts){out.innerHTML='';return toast('Completa la verificación anti-robots')}
+  const r=await api({action:'track',id,cedula:ced,ts});tsReset('tsT');
   /* la respuesta debe corresponder al titular: si el servidor devuelve la cédula, se verifica también aquí */
   const ok=r.ok&&(r.cedula==null||nc(r.cedula)==nc(ced));
   if(!ok){TK.n++;if(TK.n>=5)TK.t=Date.now()+60000;
-    const net=!r.ok&&/conexi|URL|Apps Script|Falta pegar/i.test(String(r.error||''));
+    const net=!r.ok&&/conexi|URL|Apps Script|Falta pegar|Demasiados|verificaci/i.test(String(r.error||''));
     out.innerHTML=`<p class="tke" style="margin-top:12px">${net?e(r.error):'No encontramos un pedido con esos datos. Verifica tu cédula / RUC y el número de pedido.'}</p>`;return}
   TK.n=0;$('#tkc').value='';
   const cur=Math.max(0,ESTS.indexOf(nEst(r.estado))),et=Array.isArray(r.etapas)?r.etapas:[];
@@ -257,6 +292,11 @@ async function trackOrder(){
   out.innerHTML=`<p style="margin:14px 0 0;color:#0f1c2e"><b>Pedido ${e(r.id)}</b>${r.fecha?' · '+e(r.fecha):''}</p><ul class="tl2">${st.map(x=>{const c=cur==4||x.i<cur?'done':x.i==cur?'cur':'todo';
     return`<li class="${c}"><i aria-hidden="true">${c=='done'?'✓':''}</i>${e(x.n)}${c=='cur'?'<span class="sr"> (estado actual)</span>':''}${x.i==2&&r.guia?`<small><span class="gz"># Guía: ${e(r.guia)}</span></small>`:''}</li>`}).join('')}</ul>`;
 }
+addEventListener('keydown',ev=>{if(ev.key!='Tab'||$('#ov').style.display=='block')return;
+  const d=$('#cv').classList.contains('on')?$('#cd'):$('#sv').classList.contains('on')?$('#sd'):null;if(!d)return;
+  const f=[...d.querySelectorAll('a[href],button:not([disabled]),input:not([disabled]),select,textarea')].filter(x=>x.offsetParent);if(!f.length)return;
+  const a=f[0],z=f[f.length-1],c=document.activeElement;
+  if(ev.shiftKey&&c==a){ev.preventDefault();z.focus()}else if(!ev.shiftKey&&c==z){ev.preventDefault();a.focus()}});
 /* ===== ENVÍO ===== */
 const ZONES=[['Provincia de Pichincha','envio_pichincha',3.5],['Resto de Provincias','envio_resto',7],['Provincia de Galápagos','envio_galapagos',12]];
 const gmin=()=>{const v=parseFloat(S.cfg.envio_gratis);return isNaN(v)?100:v},zc=i=>{const v=parseFloat(S.cfg[ZONES[i][1]]);return isNaN(v)?ZONES[i][2]:v};
@@ -297,7 +337,7 @@ const OBL='<div class="er" id="e_ID" role="alert">Este campo es obligatorio.</di
 const FORM=`<div id="fr"></div><div id="tt"></div>
   <h3>Datos del cliente</h3><p class="mn">Solo pedimos los datos necesarios para procesar y entregar tu pedido.</p><label for="c1">Cédula / RUC *</label><div style="display:flex;gap:6px"><input id="c1" inputmode="numeric" autocomplete="off" aria-required="true"></div>
   <div class="g2"><div><label for="c2">Teléfono / WhatsApp *</label><input id="c2" type="tel" autocomplete="tel" aria-required="true"></div><div><label for="c3">Nombres / Razón social *</label><input id="c3" autocomplete="name" aria-required="true"></div></div>
-  <label for="c4">Correo (opcional)</label><input id="c4" type="email" autocomplete="email"><label for="c5">Método de pago *</label><select id="c5" onchange="payInfo()"></select><div id="pi"></div>
+  <label for="c4">Correo (opcional)</label><input id="c4" type="email" autocomplete="email"><label for="c5">Método de pago *</label><select id="c5" onchange="payInfo()"></select><div id="pi"></div><p class="mn">Tu pedido quedará <b>pendiente de pago</b>. Te contactaremos por WhatsApp para confirmar tus datos y coordinar la transferencia.</p>
   <div class="shp"><h3>Envío</h3>
   <div class="sg"><button type="button" id="sT1" class="on" onclick="setShip('envio')">Enviar<small>a la dirección</small></button><button type="button" id="sT2" onclick="setShip('retiro')">Retiro en local</button></div>
   <div id="sRet" class="rt" style="display:none"></div>
@@ -313,10 +353,10 @@ const FORM=`<div id="fr"></div><div id="tt"></div>
   </div></div>
   <label for="c7">Observación (opcional)</label><input id="c7">
   <div class="cons"><input type="checkbox" id="c8" aria-required="true" onchange="fe('c8',0)"><label for="c8">He leído y acepto la <button type="button" class="lk" onclick="legal('priv')">Política de privacidad</button> y los <button type="button" class="lk" onclick="legal('terms')">Términos y condiciones</button>, y autorizo el uso de mis datos para procesar y entregar mi pedido. *</label></div><div class="er" id="e_c8" role="alert">Debes aceptar para continuar.</div>
-  <button class="b1" id="ok" onclick="order()">Confirmar pedido</button>`;
+  <div style="position:absolute;left:-9999px" aria-hidden="true"><label for="hp">No llenar este campo</label><input id="hp" tabindex="-1" autocomplete="off"></div><div id="tsO"></div><button class="b1" id="ok" onclick="order()">Confirmar pedido</button>`;
 function cartUI(){
   const v=$('#cv');v.style.display='block';document.body.style.overflow='hidden';
-  if(!CF){CF=1;$('#cf').innerHTML=FORM}
+  if(!CF){CF=1;$('#cf').innerHTML=FORM}tsMount('tsO');
   payUI();cartRender();
   requestAnimationFrame(()=>{v.classList.add('on');$('#cxb').focus({preventScroll:true})});
 }
@@ -344,24 +384,28 @@ function rmv(i){S.cart.splice(i,1);paint();cartRender()}
 async function order(){
   const c={cedula:$('#c1').value.trim(),telefono:$('#c2').value.trim(),nombre:$('#c3').value.trim(),correo:$('#c4').value.trim(),direccion:''};
   if(!c.cedula||!c.telefono||!c.nombre)return toast('Completa los campos obligatorios (*)');
+  if(!cedOk(c.cedula))return toast('Revisa tu cédula / RUC');
+  if(!/^\+?[\d\s()\-]{7,20}$/.test(c.telefono))return toast('Revisa tu teléfono');
+  if(c.correo&&!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(c.correo))return toast('Revisa tu correo');
   if(!$('#c8').checked){fe('c8',1);$('#c8').scrollIntoView({block:'center',behavior:'smooth'});$('#c8').focus({preventScroll:true});return toast('Debes aceptar la política de privacidad y los términos')}
   if(!shipOK())return toast('Completa los datos de envío');
   const P=isPick(),prov=$('#sProv').value,cl=t=>String(t||'').replace(/\s*\|\s*/g,' / ').trim(),dest=cl($('#sDest').value),inf=cl($('#sInfo').value);
   c.direccion=P?'Retiro en local: '+cl(S.cfg.retiro_nombre||'Local')+(S.cfg.retiro_maps?' | Ubicación: '+mapsUrl(S.cfg.retiro_maps):''):['Provincia: '+prov,'Cantón: '+CITYO.c,'Sector: '+$('#sSec').value,'Calle principal: '+cl($('#sCalle').value),'Calle secundaria: '+cl($('#sNum').value)].concat(inf?['Información adicional: '+inf]:[],['Destinatario: '+(dest||c.nombre)]).join(' | ');
   const zona=P?'Retiro en local':ZONES[zoneIdx(prov)][0];
   const pg=$('#c5').value,ob=$('#c7').value;
+  const ts=tsTok('tsO');if(TS_KEY&&!ts)return toast('Completa la verificación anti-robots');
   $('#ok').disabled=true;$('#ok').textContent='Procesando…';
-  const r=await api({action:'order',cliente:c,items:S.cart,pago:pg,obs:ob,canal:'Web',ivaIncluido:true,zona:zona});
+  const r=await api({action:'order',cliente:c,items:S.cart,pago:pg,obs:ob,canal:'Web',zona:zona,hp:$('#hp').value,ts});tsReset('tsO');
   if(!r.ok){toast(r.error);$('#ok').disabled=false;$('#ok').textContent='Confirmar pedido';return}
   /* el precio de la tienda ya incluye IVA: total = suma de precios; el IVA solo se desglosa */
-  const T=split(r.items.reduce((a,i)=>a+i.qty*i.precio,0)),E=r.envio!==undefined?+r.envio:(shipCost()||0),GT=r2(T.t+E);
+  const T=split(r.items.reduce((a,i)=>a+i.qty*i.precio,0)),E=r.envio!==undefined?+r.envio:(shipCost()||0),GT=(r.total!=null&&isFinite(+r.total))?r2(+r.total):r2(T.t+E);
   if(Math.abs(GT-(+r.total))>.01)console.warn('El total que guardó la hoja ('+r.total+') difiere del total del comprobante ('+GT+'). Actualiza el Apps Script.');
   const txt=`Hola ROUMANS, pedido ${r.id}\nCliente: ${c.nombre} (${c.cedula})\n`+r.items.map(i=>`- ${i.qty} x ${i.nombre}${i.color?' ('+i.color+')':''}`).join('\n')+`\nEnvío (${zona}): ${E?m(E):'GRATIS'}\nTotal (IVA incluido): ${m(GT)} USD\nPago: ${pg}\nEntrega:\n${c.direccion.split(' | ').join('\n')}`;
   LAST={id:r.id,fecha:now(),cli:c,items:r.items,pago:pg,obs:ob,sub:T.s,iva:T.i,total:GT,inc:1,envio:E,zona:zona};
   S.cart=[];['c1','c2','c3','c4','c7','sProv','sCity','sCalle','sNum','sInfo','sDest'].forEach(k=>$('#'+k).value='');CITYO=null;cityUI();$('#c8').checked=false;
   $('#ok').disabled=false;$('#ok').textContent='Confirmar pedido';
   load();closeCart();
-  show(`<h2>¡Pedido registrado!</h2><p>N° ${e(r.id)} · Total ${m(GT)} USD (IVA incluido y envío)</p>${S.cfg.whatsapp?`<a class="b1" style="display:inline-block;text-decoration:none" target="_blank" href="https://wa.me/${e(S.cfg.whatsapp)}?text=${encodeURIComponent(txt)}">Enviar comprobante por WhatsApp</a>`:''} <button class="b1" onclick="pdf(LAST)">Descargar comprobante PDF</button> <button class="b2" onclick="hide()">Seguir comprando</button>`);
+  show(`<h2>¡Pedido registrado!</h2><p>N° <b>${e(r.id)}</b> · Total ${m(GT)} USD (IVA incluido y envío)</p><p>Guarda tu número de pedido y tu cédula / RUC: los necesitas para el seguimiento. Te contactaremos por WhatsApp para confirmar tu pedido y coordinar el pago por transferencia.</p>${S.cfg.whatsapp?`<a class="b1" style="display:inline-block;text-decoration:none" target="_blank" rel="noopener" href="https://wa.me/${wapp()}?text=${encodeURIComponent(txt)}">Enviar comprobante por WhatsApp</a>`:''} <button class="b1" onclick="pdf(LAST)">Descargar comprobante PDF</button> <button class="b2" onclick="hide()">Seguir comprando</button>`);
 }
 
 
@@ -407,33 +451,33 @@ async function adminLoad(){const r=await api({action:'admin',key:S.key});if(!r.o
 async function sync(){if(await adminLoad()){admin();load();toast('Sincronizado')}}
 const TABS=['Resumen','Productos','Inventario','Ventas','Clientes','Config'];let tab='Resumen',F=null,PM=null,CD=null;
 function admin(){
-  $('#adm').style.display='block';
-  $('#adm').innerHTML=`<div class="top"><b>ROUMANS ADMIN</b><span>${TABS.map(t=>`<button class="tb ${t==tab?'on':''}" onclick="tab='${t}';F=null;PM=null;CD=null;admin()">${t}</button>`).join('')}</span><span><button class="b2" onclick="sync()">Sincronizar</button><button class="b2" onclick="$('#adm').style.display='none';history.replaceState(null,'',location.pathname)">Ver tienda</button></span></div><div class="pad">${V[tab]()}</div>`;
+  $('#adm').style.display='block';idle();
+  $('#adm').innerHTML=`<div class="top"><b>ROUMANS ADMIN</b><span>${TABS.map(t=>`<button class="tb ${t==tab?'on':''}" onclick="tab='${t}';F=null;PM=null;CD=null;admin()">${t}</button>`).join('')}</span><span><button class="b2" onclick="sync()">Sincronizar</button><button class="b2" onclick="$('#adm').style.display='none';history.replaceState(null,'',location.pathname)">Ver tienda</button><button class="b2" onclick="logout()">Salir</button></span></div><div class="pad">${V[tab]()}</div>`;
 }
 const kp=(a,b)=>`<div>${a}<b>${b}</b></div>`;
 const inp=(k,l,t='text')=>`<div><label>${l}</label><input type="${t}" value="${e(F[k])}" oninput="F.${k}=this.value"></div>`;
 const V={
 Resumen(){const A=S.A,low=A.PRODUCTOS.filter(x=>+x.stock<=+x.minimo);
-  return`<div class="kp">${kp('Ingresos por ventas',m(A.VENTAS.reduce((a,x)=>a+ +x.total,0)))}${kp('Valor inventario (costo)',m(A.PRODUCTOS.reduce((a,x)=>a+x.costo*x.stock,0)))}${kp('Alertas de stock bajo',low.length)}${kp('Clientes',A.CLIENTES.length)}</div><h3>Productos con stock bajo</h3>${tbl(['Producto','Stock','Mínimo'],low.map(x=>[e(x.nombre),x.stock,x.minimo]))}`},
+  return`<div class="kp">${kp('Ingresos por ventas',m(A.VENTAS.reduce((a,x)=>a+ +x.total,0)))}${kp('Valor inventario (costo)',m(A.PRODUCTOS.reduce((a,x)=>a+x.costo*x.stock,0)))}${kp('Alertas de stock bajo',low.length)}${kp('Clientes',A.CLIENTES.length)}</div><h3>Productos con stock bajo</h3>${tbl(['Producto','Stock','Mínimo'],low.map(x=>[e(x.nombre),e(x.stock),e(x.minimo)]))}`},
 Productos(){
   if(F)return`<div class="fm"><h3>${F._i!=null?'Editar':'Nuevo'} producto</h3><div class="g2">${inp('sku','Código SKU *')}${inp('barcode','Código de barras')}${inp('nombre','Nombre *')}${inp('categoria','Categoría *')}${inp('costo','Costo','number')}${inp('precio','Precio venta (IVA incluido) *','number')}${inp('stock','Stock actual *','number')}${inp('minimo','Stock mínimo','number')}${inp('unidad','Unidad')}</div>
   <label>Descripción (se respetan los saltos de línea; usa **texto** para negrita)</label><textarea rows="7" oninput="F.descripcion=this.value">${e(F.descripcion)}</textarea>
   <h4>Información del producto</h4><small>Secciones que se muestran debajo del producto (ej. Materiales, Medidas, Cuidados). Admiten saltos de línea y **negrita**.</small>
   ${(F.info||[]).map((x,i)=>`<div class="fm" style="background:#f4f4f6;margin:8px 0"><label>Título</label><input value="${e(x.t)}" oninput="F.info[${i}].t=this.value" placeholder="Ej. Materiales"><label>Contenido</label><textarea rows="4" oninput="F.info[${i}].c=this.value">${e(x.c)}</textarea><button class="b2" onclick="F.info.splice(${i},1);admin()">Quitar sección</button></div>`).join('')}
   <button class="b2" onclick="F.info=F.info||[];F.info.push({t:'',c:''});admin()">+ Añadir sección de información</button>
-  <h4>Colores disponibles</h4><div class="th">${F.colores.map((c,i)=>`<span class="sw"><i style="background:${e(c.h)}"></i>${e(c.n)} <button class="b2" onclick="F.colores.splice(${i},1);admin()">×</button></span>`).join('')||'<small>Sin colores (opcional)</small>'}</div>
+  <h4>Colores disponibles</h4><div class="th">${F.colores.map((c,i)=>`<span class="sw"><i style="background:${hx(c.h)}"></i>${e(c.n)} <button class="b2" onclick="F.colores.splice(${i},1);admin()">×</button></span>`).join('')||'<small>Sin colores (opcional)</small>'}</div>
   <div style="display:flex;gap:6px"><input type="color" id="chx" value="#000000" style="width:56px;padding:2px"><input id="chn" placeholder="Nombre del color (ej. Negro)" onkeydown="if(event.key=='Enter')addCol()"><button class="b2" onclick="addCol()">+ Añadir color</button></div>
   <label><input type="checkbox" style="width:auto" ${F.visible=='SI'?'checked':''} onchange="F.visible=this.checked?'SI':'NO'"> Visible en tienda pública</label>
   <h4>Galería (${F.imagenes.length}/8) — la #1 es la portada</h4><div class="th">${F.imagenes.map((u,i)=>`<div><img src="${e(u)}"><br><button class="b2" onclick="F.imagenes.splice(${i},1);admin()">Quitar</button>${i?`<button class="b2" onclick="F.imagenes.unshift(F.imagenes.splice(${i},1)[0]);admin()">★</button>`:''}</div>`).join('')}</div>
-  <input type="file" accept="image/*" multiple onchange="up(this)"><div style="display:flex;gap:6px"><input id="url" placeholder="o pega un enlace de imagen (URL)"><button class="b2" onclick="if($('#url').value&&F.imagenes.length<8){F.imagenes.push($('#url').value);admin()}">Añadir</button></div>
+  <input type="file" accept="image/*" multiple onchange="up(this)"><div style="display:flex;gap:6px"><input id="url" placeholder="o pega un enlace de imagen (URL)"><button class="b2" onclick="const u=su($('#url').value);if(!u)return toast('Solo se permiten enlaces https://');if(F.imagenes.length<8){F.imagenes.push(u);admin()}">Añadir</button></div>
   <button class="b1" onclick="saveP()">Guardar producto</button> <button class="b2" onclick="saveP(true)">Guardar y añadir otro (+)</button> <button class="b2" onclick="F=null;admin()">Cancelar</button></div>`;
-  return`<button class="b1" onclick="F={visible:'SI',unidad:'Unidad',imagenes:[],colores:[],info:[]};admin()">+ Nuevo producto</button>`+tbl(['','SKU','Producto','Categoría','Fotos','Precio','Stock',''],S.A.PRODUCTOS.map((x,i)=>[imgs(x)[0]?`<img src="${e(imgs(x)[0])}" width="40">`:'',e(x.sku),e(x.nombre),e(x.categoria),imgs(x).length,m(x.precio),x.stock,`<button class="b2" onclick="F={...S.A.PRODUCTOS[${i}],imagenes:imgs(S.A.PRODUCTOS[${i}]),colores:cols(S.A.PRODUCTOS[${i}]),info:infoOf(S.A.PRODUCTOS[${i}].sku,S.A.config),_i:${i}};admin()">Editar</button><button class="b2" onclick="delP(${i})">Borrar</button>`]))},
+  return`<button class="b1" onclick="F={visible:'SI',unidad:'Unidad',imagenes:[],colores:[],info:[]};admin()">+ Nuevo producto</button>`+tbl(['','SKU','Producto','Categoría','Fotos','Precio','Stock',''],S.A.PRODUCTOS.map((x,i)=>[imgs(x)[0]?`<img src="${e(imgs(x)[0])}" width="40">`:'',e(x.sku),e(x.nombre),e(x.categoria),imgs(x).length,m(x.precio),e(x.stock),`<button class="b2" onclick="F={...S.A.PRODUCTOS[${i}],imagenes:imgs(S.A.PRODUCTOS[${i}]),colores:cols(S.A.PRODUCTOS[${i}]),info:infoOf(S.A.PRODUCTOS[${i}].sku,S.A.config),_i:${i}};admin()">Editar</button><button class="b2" onclick="delP(${i})">Borrar</button>`]))},
 Inventario(){const A=S.A;
-  return`<div class="fm"><h3>Movimiento de inventario</h3><div class="g2"><div><label>Producto</label><select id="as">${A.PRODUCTOS.map(p=>`<option value="${e(p.sku)}">${e(p.nombre)} (stock ${p.stock})`).join('')}</select></div><div><label>Tipo</label><select id="at"><option value="ENTRADA">ENTRADA (+)<option value="SALIDA">SALIDA (−)<option value="AJUSTE">FIJAR STOCK EXACTO</select></div><div><label>Cantidad</label><input type="number" id="aq"></div><div><label>Motivo</label><input id="am"></div></div><button class="b1" onclick="adj()">Aplicar ajuste</button></div>
-  <h3>Kardex</h3>${tbl(['Fecha','Producto','Tipo','Cant.','Anterior → Nuevo','Motivo'],[...A.KARDEX].reverse().slice(0,200).map(k=>[e(k.fecha),e(k.producto),e(k.tipo),k.cantidad,k.anterior+' → '+k.nuevo,e(k.motivo)]))}`},
+  return`<div class="fm"><h3>Movimiento de inventario</h3><div class="g2"><div><label>Producto</label><select id="as">${A.PRODUCTOS.map(p=>`<option value="${e(p.sku)}">${e(p.nombre)} (stock ${e(p.stock)})`).join('')}</select></div><div><label>Tipo</label><select id="at"><option value="ENTRADA">ENTRADA (+)<option value="SALIDA">SALIDA (−)<option value="AJUSTE">FIJAR STOCK EXACTO</select></div><div><label>Cantidad</label><input type="number" id="aq"></div><div><label>Motivo</label><input id="am"></div></div><button class="b1" onclick="adj()">Aplicar ajuste</button></div>
+  <h3>Kardex</h3>${tbl(['Fecha','Producto','Tipo','Cant.','Anterior → Nuevo','Motivo'],[...A.KARDEX].reverse().slice(0,200).map(k=>[e(k.fecha),e(k.producto),e(k.tipo),e(k.cantidad),e(k.anterior+' → '+k.nuevo),e(k.motivo)]))}`},
 Ventas(){const A=S.A;
-  return`<div class="fm"><h3>Venta directa (mostrador)</h3><div class="g2"><div><label>Cédula / RUC</label><input id="v1"></div><div><label>Cliente</label><input id="v2" value="Consumidor final"></div><div><label>Producto</label><select id="v3">${A.PRODUCTOS.map(p=>`<option value="${e(p.sku)}">${e(p.nombre)} (${p.stock})`).join('')}</select></div><div><label>Cantidad</label><input type="number" id="v4" value="1"></div><div><label>Pago</label><select id="v5"><option>Efectivo<option>Transferencia<option>Tarjeta</select></div></div><button class="b1" onclick="manual()">Emitir venta y descontar stock</button></div>
-  ${tbl(['N°','Fecha','Cliente','Artículos','Pago','Total','Estado','# Guía','Comprobante'],[...A.VENTAS].reverse().map(v=>{let it='';try{it=JSON.parse(v.items).map(i=>i.qty+'× '+i.nombre+(i.color?' ('+i.color+')':'')).join(', ')}catch{}return[e(v.id),e(v.fecha),e(v.cliente),e(it),e(v.pago),m(v.total),`<select class="es" onchange="setEst('${e(v.id)}',this.value)">${ESTS.map(x=>`<option ${x==nEst(v.estado)?'selected':''}>${x}</option>`).join('')}</select>`,`<input class="gi" value="${e(v.guia)}" placeholder="# Guía" onchange="setGuia('${e(v.id)}',this.value)">`,`<button class="b2" onclick="pdfV('${e(v.id)}')">PDF</button>${v.comprobante?`<a class="b2" style="text-decoration:none;color:inherit;display:inline-block" href="${e(v.comprobante)}" target="_blank" rel="noopener">Guardado</a>`:''}`]}))}`},
+  return`<div class="fm"><h3>Venta directa (mostrador)</h3><div class="g2"><div><label>Cédula / RUC</label><input id="v1"></div><div><label>Cliente</label><input id="v2" value="Consumidor final"></div><div><label>Producto</label><select id="v3">${A.PRODUCTOS.map(p=>`<option value="${e(p.sku)}">${e(p.nombre)} (${e(p.stock)})`).join('')}</select></div><div><label>Cantidad</label><input type="number" id="v4" value="1"></div><div><label>Pago</label><select id="v5"><option>Efectivo<option>Transferencia<option>Tarjeta</select></div></div><button class="b1" onclick="manual()">Emitir venta y descontar stock</button></div>
+  ${tbl(['N°','Fecha','Cliente','Artículos','Pago','Total','Estado','# Guía','Comprobante'],[...A.VENTAS].reverse().map(v=>{let it='';try{it=JSON.parse(v.items).map(i=>i.qty+'× '+i.nombre+(i.color?' ('+i.color+')':'')).join(', ')}catch{}return[e(v.id),e(v.fecha),e(v.cliente),e(it),e(v.pago),m(v.total),`<select class="es" data-v="${e(v.id)}" onchange="setEst(this.dataset.v,this.value)">${ESTS.map(x=>`<option ${x==nEst(v.estado)?'selected':''}>${x}</option>`).join('')}</select>`,`<input class="gi" value="${e(v.guia)}" placeholder="# Guía" data-v="${e(v.id)}" onchange="setGuia(this.dataset.v,this.value)">`,`<button class="b2" data-v="${e(v.id)}" onclick="pdfV(this.dataset.v)">PDF</button>${v.comprobante?`<a class="b2" style="text-decoration:none;color:inherit;display:inline-block" href="${e(su(v.comprobante))}" target="_blank" rel="noopener">Guardado</a>`:''}`]}))}`},
 Clientes(){
   if(!F)F={cedula:'',nombre:'',telefono:'',correo:'',direccion:''};
   return`<div class="fm"><h3>Crear / editar cliente</h3><div class="g2">${inp('cedula','Cédula / RUC *')}${inp('nombre','Nombres / Razón social *')}${inp('telefono','Teléfono *')}${inp('correo','Correo')}${inp('direccion','Dirección')}</div><button class="b1" onclick="saveC()">Guardar cliente</button></div>`+tbl(['Cédula','Nombres','Teléfono','Correo','Dirección',''],S.A.CLIENTES.map((c,i)=>[e(c.cedula),e(c.nombre),e(c.telefono),e(c.correo),e(c.direccion),`<button class="b2" onclick="F={...S.A.CLIENTES[${i}]};admin()">Editar</button><button class="b2" onclick="delC(${i})">Borrar</button>`]))},
@@ -450,48 +494,55 @@ function addCol(){const n=$('#chn').value.trim();if(!n)return toast('Escribe el 
 async function up(inp){
   for(const f of [...inp.files]){if(F.imagenes.length>=8)break;toast('Subiendo imagen…');const r=await api({action:'upload',key:S.key,data:await rz(f)});r.ok?F.imagenes.push(r.url):toast(r.error)}admin();
 }
-async function saveTable(t,rows){const r=await api({action:'save',key:S.key,table:t,rows});if(!r.ok)toast(r.error);else toast('Guardado');return r.ok}
-const cfgRows=c=>Object.keys(c).map(k=>({clave:k,valor:c[k]}));
-async function saveInfo(M){const c={...S.A.config,info_productos:JSON.stringify(M)};if((S.A.config.info_productos||'{}')==c.info_productos)return true;if(await saveTable('CONFIGURACION',cfgRows(c))){S.A.config=c;return true}return false}
+/* Operaciones puntuales en el servidor: ya no se reescriben tablas completas (antes, guardar con datos viejos pisaba ventas y stock nuevos) */
+async function call(o){const r=await api({...o,key:S.key});if(!r.ok){toast(r.error||'Error');return false}return r}
+let IDL;const idle=()=>{clearTimeout(IDL);IDL=setTimeout(()=>logout(true),900000)};
+function logout(auto){clearTimeout(IDL);S.key='';S.A=null;F=null;PM=null;CD=null;$('#adm').style.display='none';$('#adm').innerHTML='';history.replaceState(null,'',location.pathname);if(auto===true)toast('Sesión cerrada por inactividad')}
+addEventListener('click',()=>{if(S.key)idle()});
+async function saveInfo(M){const v=JSON.stringify(M);if((S.A.config.info_productos||'{}')==v)return true;return !!await call({action:'cfgSet',values:{info_productos:v}})}
 async function saveP(more){
-  if(!F.sku||!F.nombre||F.precio==null)return toast('Completa SKU, nombre y precio');
-  const o={...F,imagenes:JSON.stringify(F.imagenes),colores:JSON.stringify(F.colores)};delete o._i;delete o.info;const l=[...S.A.PRODUCTOS],old=F._i!=null?S.A.PRODUCTOS[F._i].sku:null,
-    inf=(F.info||[]).map(x=>({t:String(x.t||'').trim(),c:String(x.c||'').trim()})).filter(x=>x.t||x.c);
-  if(F._i!=null)l[F._i]=o;else if(l.some(x=>x.sku==o.sku))return toast('SKU repetido');else l.push(o);
-  if(await saveTable('PRODUCTOS',l)){S.A.PRODUCTOS=l;
-    const M=infoMap(S.A.config);if(old&&old!=o.sku)delete M[old];if(inf.length)M[o.sku]=inf;else delete M[o.sku];
-    await saveInfo(M);
-    F=more?{visible:'SI',unidad:'Unidad',imagenes:[],colores:[],info:[]}:null;admin();load()}
+  if(!F.sku||!F.nombre||F.precio==null||F.precio==='')return toast('Completa SKU, nombre y precio');
+  if(!(+F.precio>=0)||!(+(F.stock||0)>=0))return toast('Precio y stock deben ser números válidos');
+  const o={...F,imagenes:JSON.stringify(F.imagenes),colores:JSON.stringify(F.colores)};delete o._i;delete o.info;
+  const old=F._i!=null?S.A.PRODUCTOS[F._i].sku:null,inf=(F.info||[]).map(x=>({t:String(x.t||'').trim(),c:String(x.c||'').trim()})).filter(x=>x.t||x.c);
+  if(F._i==null&&S.A.PRODUCTOS.some(x=>x.sku==o.sku))return toast('SKU repetido');
+  if(!await call({action:'prodSave',row:o,oldSku:old}))return;
+  const M=infoMap(S.A.config);if(old&&old!=o.sku)delete M[old];if(inf.length)M[o.sku]=inf;else delete M[o.sku];
+  await saveInfo(M);toast('Guardado');
+  F=more?{visible:'SI',unidad:'Unidad',imagenes:[],colores:[],info:[]}:null;await adminLoad();admin();load()
 }
-async function delP(i){if(!confirm('¿Borrar producto?'))return;const sku=S.A.PRODUCTOS[i].sku,l=S.A.PRODUCTOS.filter((_,j)=>j!=i);if(await saveTable('PRODUCTOS',l)){S.A.PRODUCTOS=l;const M=infoMap(S.A.config);if(M[sku]){delete M[sku];await saveInfo(M)}admin();load()}}
+async function delP(i){if(!confirm('¿Borrar producto?'))return;const sku=S.A.PRODUCTOS[i].sku;if(!await call({action:'prodDel',sku}))return;
+  const M=infoMap(S.A.config);if(M[sku]){delete M[sku];await saveInfo(M)}toast('Producto borrado');await adminLoad();admin();load()}
 async function adj(){
-  const p=S.A.PRODUCTOS.find(x=>x.sku==$('#as').value),t=$('#at').value,q=+$('#aq').value;if(!p||isNaN(q)||$('#aq').value==='')return toast('Indica la cantidad');
-  const a=+p.stock,n=t=='ENTRADA'?a+q:t=='SALIDA'?a-q:q;if(n<0)return toast('Stock no puede ser negativo');p.stock=n;
-  const k={fecha:now(),sku:p.sku,producto:p.nombre,tipo:t,cantidad:q,anterior:a,nuevo:n,motivo:$('#am').value||'Ajuste manual'};
-  if(await saveTable('PRODUCTOS',S.A.PRODUCTOS)){await api({action:'append',key:S.key,table:'KARDEX',rows:[k]});S.A.KARDEX.push(k);admin();load()}
+  const sku=$('#as').value,t=$('#at').value,q=$('#aq').value;if(!sku||q===''||isNaN(+q))return toast('Indica la cantidad');
+  if(!await call({action:'stock',sku,tipo:t,qty:+q,motivo:$('#am').value}))return;toast('Inventario actualizado');await adminLoad();admin();load()
 }
 async function manual(){
-  const r=await api({action:'order',key:S.key,canal:'Mostrador',pago:$('#v5').value,cliente:{cedula:$('#v1').value.trim(),nombre:$('#v2').value},items:[{sku:$('#v3').value,qty:+$('#v4').value}]});
+  const ced=$('#v1').value.trim(),q=Math.floor(+$('#v4').value);if(!ced)return toast('Indica la cédula / RUC (o 9999999999 para consumidor final)');if(!(q>=1))return toast('Cantidad inválida');
+  const r=await api({action:'order',key:S.key,canal:'Mostrador',pago:$('#v5').value,cliente:{cedula:ced,nombre:$('#v2').value},items:[{sku:$('#v3').value,qty:q}]});
   if(!r.ok)return toast(r.error);toast('Venta '+r.id+' registrada');await adminLoad();admin();load()
 }
-async function setEst(id,val){const l=S.A.VENTAS,v=l.find(x=>x.id==id),i=ESTS.indexOf(val);let et=[];try{et=JSON.parse(v.etapas||'[]')}catch{}
+async function setEst(id,val){const v=S.A.VENTAS.find(x=>x.id==id),i=ESTS.indexOf(val);if(!v||i<0)return;let et=[];try{et=JSON.parse(v.etapas||'[]')}catch{}
   et=et.filter(n=>ESTS.indexOf(n)<=i);if((i==2||i==3)&&!et.includes(val))et.push(val);
-  v.estado=val;v.etapas=JSON.stringify(et);if(await saveTable('VENTAS',l))admin()}
-async function setGuia(id,val){const l=S.A.VENTAS,v=l.find(x=>x.id==id);v.guia=val.trim();if(await saveTable('VENTAS',l))toast('Guía guardada')}
+  if(await call({action:'ventaSet',id,estado:val,etapas:et})){v.estado=val;v.etapas=JSON.stringify(et);toast('Estado actualizado');admin()}}
+async function setGuia(id,val){if(await call({action:'ventaSet',id,guia:val.trim()})){const v=S.A.VENTAS.find(x=>x.id==id);if(v)v.guia=val.trim();toast('Guía guardada')}}
 async function saveC(){
   if(!F.cedula||!F.nombre||!F.telefono)return toast('Completa los campos obligatorios');
-  const l=S.A.CLIENTES.filter(c=>c.cedula!=F.cedula);l.push(F);if(await saveTable('CLIENTES',l)){S.A.CLIENTES=l;F=null;admin()}
+  if(await call({action:'cliSave',row:F})){F=null;await adminLoad();admin();toast('Guardado')}
 }
-async function delC(i){if(!confirm('¿Borrar cliente?'))return;const l=S.A.CLIENTES.filter((_,j)=>j!=i);if(await saveTable('CLIENTES',l)){S.A.CLIENTES=l;admin()}}
+async function delC(i){if(!confirm('¿Borrar cliente?'))return;if(await call({action:'cliDel',cedula:S.A.CLIENTES[i].cedula})){await adminLoad();admin()}}
 const draftCfg=()=>{if($('#f1'))CD={iva:$('#f1').value,whatsapp:$('#f2').value,anuncio:$('#f3').value,hero:$('#f4').value,banco:$('#f5').value,envio_pichincha:$('#f7').value,envio_resto:$('#f8').value,envio_galapagos:$('#f9').value,envio_gratis:$('#f10').value,retiro_nombre:$('#f11').value,retiro_maps:$('#f12').value}};
 function pmAdd(){draftCfg();PM.push({n:'',on:1,t:'',info:''});admin()}
 function pmDel(i){draftCfg();PM.splice(i,1);admin()}
 async function saveCfg(){
   const pays=(PM||payList(S.A.config)).filter(x=>x.n.trim());
   if(!pays.some(x=>x.on))return toast('Activa al menos un método de pago');
-  const c={...S.A.config,iva:$('#f1').value,whatsapp:$('#f2').value.replace(/\D/g,''),anuncio:$('#f3').value,hero:$('#f4').value,banco:$('#f5').value,envio_pichincha:$('#f7').value,envio_resto:$('#f8').value,envio_galapagos:$('#f9').value,envio_gratis:$('#f10').value,retiro_nombre:$('#f11').value,retiro_maps:$('#f12').value,pagos:JSON.stringify(pays)};
-  if(await saveTable('CONFIGURACION',Object.keys(c).map(k=>({clave:k,valor:c[k]})))){
-    S.A.config=c;PM=null;CD=null;const nk=$('#f6').value;if(nk){const r=await api({action:'setKey',key:S.key,newKey:nk});if(r.ok)S.key=nk}load();admin()}
+  if(!(parseFloat($('#f1').value)>=0))return toast('El IVA no es válido');
+  const nk=$('#f6').value;if(nk&&nk.length<12)return toast('La nueva clave debe tener al menos 12 caracteres');
+  const v={iva:$('#f1').value,whatsapp:$('#f2').value.replace(/\D/g,''),anuncio:$('#f3').value,hero:$('#f4').value,banco:$('#f5').value,envio_pichincha:$('#f7').value,envio_resto:$('#f8').value,envio_galapagos:$('#f9').value,envio_gratis:$('#f10').value,retiro_nombre:$('#f11').value,retiro_maps:$('#f12').value,pagos:JSON.stringify(pays)};
+  if(!await call({action:'cfgSet',values:v}))return;
+  if(nk){const r=await api({action:'setKey',key:S.key,newKey:nk});if(r.ok)S.key=nk;else toast(r.error)}
+  PM=null;CD=null;toast('Guardado');await adminLoad();admin();load()
 }
 
 /* ===== CUMPLIMIENTO LEGAL (Ecuador), PRIVACIDAD Y COOKIES ===== */
@@ -500,7 +551,7 @@ const BIZ={nombre:'ROUMANS',razon:'',ruc:'',dir:'',correo:'info.roumans@gmail.co
   devolDias:15,      /* días para pedir devolución desde que recibes el producto */
   reembolsoDias:10,  /* días hábiles para devolver el dinero una vez aprobada la devolución */
   analyticsId:''};   /* ID de Google Analytics (G-XXXXXXX). Vacío = no se carga ninguna analítica */
-const FECHA_LEGAL='20 de noviembre de 2026';
+const FECHA_LEGAL='30 de noviembre de 2026';
 const wapp=()=>String(S.cfg.whatsapp||'').replace(/\D/g,'');
 const contacto=()=>[BIZ.correo&&`correo <a href="mailto:${e(BIZ.correo)}">${e(BIZ.correo)}</a>`,wapp()&&`WhatsApp <a href="https://wa.me/${wapp()}" target="_blank" rel="noopener">+${wapp()}</a>`].filter(Boolean).join(' o ')||'el botón «Soporte» de este sitio o nuestras redes sociales';
 const titular=()=>e(BIZ.razon||BIZ.nombre)+(BIZ.ruc?' (RUC '+e(BIZ.ruc)+')':'');
@@ -511,7 +562,7 @@ priv:()=>`<h2>Política de privacidad</h2><small>Última actualización: ${FECHA
 <h3>3. Para qué usamos tus datos y base legal</h3><ul><li>Procesar, cobrar, entregar y dar seguimiento a tu pedido (ejecución del contrato).</li><li>Emitir comprobantes y cumplir obligaciones tributarias y contables (obligación legal).</li><li>Atender tus consultas y soporte.</li><li>Medir visitas con analíticas, solo si lo aceptas en el aviso de cookies (consentimiento).</li></ul><p>No vendemos tus datos ni los usamos para decisiones automatizadas.</p>
 <h3>4. Con quién los compartimos</h3><ul><li><b>Google (Google Apps Script / Hojas de cálculo):</b> donde se registran los pedidos y el catálogo de la tienda.</li><li><b>Empresas de transporte o courier:</b> nombre, teléfono y dirección, únicamente para entregar tu pedido.</li><li><b>WhatsApp (Meta):</b> si decides enviarnos tu comprobante por ese medio.</li><li><b>Autoridades</b>, cuando la ley lo exija.</li></ul><p>Algunos de estos proveedores pueden procesar datos fuera del Ecuador. Más detalle en la <button class="lk" onclick="legal('cook')">Política de cookies</button>.</p>
 <h3>5. Consulta de pedidos protegida</h3><p>Para dar seguimiento a un pedido pedimos tu cédula / RUC y el número de pedido, de modo que solo quien hizo la compra pueda ver su información.</p>
-<h3>6. Conservación</h3><p>Guardamos tus datos mientras sean necesarios para atender tu pedido y por los plazos que exigen las normas tributarias y contables. Luego se eliminan o anonimizan.</p>
+<h3>6. Conservación</h3><p>Guardamos tus datos mientras sean necesarios para atender tu pedido y por los plazos que exigen las normas tributarias y contables (en general, hasta 7 años para documentos tributarios). Luego se eliminan o anonimizan.</p>
 <h3>7. Tus derechos</h3><p>Puedes solicitar acceso, rectificación y actualización, eliminación, oposición, limitación del tratamiento y portabilidad de tus datos, y retirar tu consentimiento cuando quieras. Escríbenos por ${contacto()} indicando tu nombre y cédula; responderemos dentro de los plazos de la LOPDP. Si consideras que tus derechos no fueron atendidos, puedes presentar un reclamo ante la Superintendencia de Protección de Datos Personales (SPDP).</p>
 <h3>8. Seguridad</h3><p>Usamos conexiones cifradas (HTTPS) y limitamos el acceso a la información al personal que la necesita para operar la tienda.</p>
 <h3>9. Cambios</h3><p>Si cambiamos esta política, publicaremos la nueva versión aquí con su fecha.</p>`,
@@ -520,7 +571,7 @@ terms:()=>`<h2>Términos y condiciones</h2><small>Última actualización: ${FECH
 <h3>1. Quiénes somos</h3><p>Este sitio es operado por ${titular()}. Al comprar aceptas estos términos, la <button class="lk" onclick="legal('priv')">Política de privacidad</button> y la <button class="lk" onclick="legal('refund')">política de devoluciones</button>.</p>
 <h3>2. Precios y disponibilidad</h3><p>Los precios están en dólares de los Estados Unidos (USD) e incluyen IVA (${ivaR()}%). El envío se calcula al finalizar la compra. La disponibilidad depende del stock mostrado; si un producto se agota antes de confirmar tu pedido, te lo informaremos.</p>
 <h3>3. Cómo se realiza un pedido</h3><p>Al confirmar el pedido se registra con un número de venta. El pedido queda sujeto a la verificación del pago y del stock. Recibirás el estado en la sección «Seguimiento de pedido» de Soporte, usando tu cédula / RUC y el número de pedido.</p>
-<h3>4. Métodos de pago</h3><p>Se muestran en el carrito los métodos habilitados en cada momento (por ejemplo, transferencia bancaria, efectivo o contra entrega y tarjeta). Las instrucciones de cada método aparecen al seleccionarlo.</p>
+<h3>4. Métodos de pago</h3><p>Por ahora el pago se realiza por transferencia bancaria: al registrar tu pedido te contactamos por WhatsApp para confirmar tus datos y coordinar la transferencia. Tu pedido queda «pendiente de pago» hasta que confirmemos el pago. El pago con tarjeta se habilitará más adelante y se procesará a través de una pasarela de pago externa; este sitio no recibe ni guarda los datos de tu tarjeta.</p>
 <h3>5. Envíos y retiro en local</h3><ul>${ZONES.map((z,i)=>`<li>${e(z[0])}: ${m(zc(i))}</li>`).join('')}<li>Envío gratis en compras desde ${m(gmin())}.</li><li>Retiro en local sin costo${S.cfg.retiro_nombre?': '+e(S.cfg.retiro_nombre):''}.</li></ul><p>Los tiempos de entrega dependen de la empresa transportista y de la zona; son estimados y no una garantía.</p>
 <h3>6. Devoluciones</h3><p>Aplican las condiciones de la <button class="lk" onclick="legal('refund')">política de devoluciones y reembolsos</button>.</p>
 <h3>7. Información de productos</h3><p>Describimos los productos con la información disponible y fotografías referenciales; el color real puede variar levemente según tu pantalla. No hacemos promesas de resultados que no podamos respaldar. Si ves un error en una descripción o precio, escríbenos para corregirlo.</p>
@@ -541,9 +592,9 @@ refund:()=>`<h2>Devoluciones y reembolsos</h2><small>Última actualización: ${F
 cook:()=>{const c=ckGet();return`<h2>Política de cookies</h2><small>Última actualización: ${FECHA_LEGAL}</small>
 <p>Las cookies y el almacenamiento local son pequeños archivos o datos que tu navegador guarda para que un sitio funcione o recuerde preferencias.</p>
 <h3>Lo que usa este sitio</h3><div class="tw"><table><tr><th>Tipo<th>Para qué<th>¿Necesita tu permiso?</tr>
-<tr><td>Necesarias (almacenamiento local)<td>Recordar tu elección sobre cookies.<td>No</tr>
+<tr><td>Necesarias (almacenamiento local)<td>Recordar tu elección sobre cookies y guardar el catálogo de productos unos minutos para que la tienda cargue más rápido.<td>No</tr>
 <tr><td>Analíticas<td>${BIZ.analyticsId?'Medir visitas y uso del sitio para mejorarlo (Google Analytics).':'Actualmente el sitio no usa analíticas. Si se activan, solo se cargarán si las aceptas.'}<td>Sí</tr></table></div>
-<h3>Servicios de terceros</h3><ul><li><b>Google Apps Script:</b> carga el catálogo y registra pedidos; Google puede registrar tu dirección IP.</li><li><b>cdnjs (Cloudflare):</b> se carga la librería que genera el comprobante en PDF, solo cuando la descargas.</li><li><b>Redes sociales y WhatsApp:</b> los íconos son enlaces; solo se comparte información si entras a esos sitios.</li></ul>
+<h3>Servicios de terceros</h3><ul><li><b>Google Apps Script:</b> carga el catálogo y registra pedidos; Google puede registrar tu dirección IP.</li><li><b>cdnjs (Cloudflare):</b> se carga la librería que genera el comprobante en PDF, solo cuando la descargas.</li>${TS_KEY?'<li><b>Cloudflare Turnstile:</b> verificación anti-robots al enviar el pedido o consultar su seguimiento.</li>':''}<li><b>Redes sociales y WhatsApp:</b> los íconos son enlaces; solo se comparte información si entras a esos sitios.</li></ul>
 <h3>Tu elección</h3><p>Estado actual: <b>${c?(c.a?'analíticas aceptadas':'solo necesarias'):'aún sin elegir'}</b>. Puedes cambiarla cuando quieras en <button class="lk" onclick="ckCfg()">Configurar cookies</button>. También puedes borrar los datos del sitio desde tu navegador.</p>`}
 };
 function legal(k){show('<div class="lgl">'+LG[k]()+'</div>')}
@@ -566,5 +617,6 @@ function ckCfg(){const c=ckGet();show(`<div class="lgl"><h2>Configurar cookies</
 ckApply();if(!ckGet())ckBanner();
 
 addEventListener('hashchange',()=>{if(location.hash=='#admin')loginUI()});
+try{const c=JSON.parse(localStorage.getItem('rm_cat')||'null');if(c&&Date.now()-c.t<18e5&&Array.isArray(c.p)){S.p=c.p;S.cfg=c.c||{};paint()}}catch{}
 load();if(location.hash=='#admin')loginUI();
 </script></body></html>
